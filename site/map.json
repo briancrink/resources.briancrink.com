@@ -3765,19 +3765,6 @@
           }
         },
         {
-          "title": "brianelisa.com",
-          "path": "/brianelisa",
-          "url": "https://websites.briancrink.com/brianelisa",
-          "dev": {
-            "status": "planned",
-            "version": "v2.0.0",
-            "category": "Site"
-          },
-          "availability": {
-            "status": "preview"
-          }
-        },
-        {
           "title": "flūevent.com",
           "path": "/fluevent",
           "url": "https://websites.briancrink.com/fluevent",
@@ -3830,25 +3817,12 @@
           }
         },
         {
-          "title": "minimalistéconsultant.com",
+          "title": "minimalistéassistant.com",
           "path": "/minimaliste",
           "url": "https://websites.briancrink.com/minimaliste",
           "dev": {
             "status": "in-development",
             "version": "v2.0.0",
-            "category": "Site"
-          },
-          "availability": {
-            "status": "preview"
-          }
-        },
-        {
-          "title": "sharewithmiamor.com",
-          "path": "/sharewithmiamor",
-          "url": "https://websites.briancrink.com/sharewithmiamor",
-          "dev": {
-            "status": "in-development",
-            "version": "v1.0.0",
             "category": "Site"
           },
           "availability": {
