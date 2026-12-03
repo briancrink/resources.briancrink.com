@@ -3752,6 +3752,19 @@
       },
       "pages": [
         {
+          "title": "BrewMyFeed.com",
+          "path": "/brewmyfeed",
+          "url": "https://websites.briancrink.com/brewmyfeed",
+          "dev": {
+            "status": "in-development",
+            "version": "v1.0.0",
+            "category": "Site"
+          },
+          "availability": {
+            "status": "preview"
+          }
+        },
+        {
           "title": "briancrink.com",
           "path": "/briancrink",
           "url": "https://websites.briancrink.com/briancrink",
@@ -3778,9 +3791,22 @@
           }
         },
         {
-          "title": "LearnOS.com",
-          "path": "/learnos",
-          "url": "https://websites.briancrink.com/learnos",
+          "title": "TheHumanAssistant.com",
+          "path": "/humanassistant",
+          "url": "https://websites.briancrink.com/humanassistant",
+          "dev": {
+            "status": "planned",
+            "version": "v2.0.0",
+            "category": "Site"
+          },
+          "availability": {
+            "status": "preview"
+          }
+        },
+        {
+          "title": "HumanCompiled.com",
+          "path": "/humancompiled",
+          "url": "https://websites.briancrink.com/humancompiled",
           "dev": {
             "status": "planned",
             "version": "v2.0.0",
@@ -3804,7 +3830,7 @@
           }
         },
         {
-          "title": "mapmybuild.com",
+          "title": "MapMyBuild.com",
           "path": "/mapmybuild",
           "url": "https://websites.briancrink.com/mapmybuild",
           "dev": {
@@ -3817,7 +3843,7 @@
           }
         },
         {
-          "title": "minimalistéassistant.com",
+          "title": "MinimalistéAssistant.com",
           "path": "/minimaliste",
           "url": "https://websites.briancrink.com/minimaliste",
           "dev": {
@@ -3830,9 +3856,22 @@
           }
         },
         {
-          "title": "tiny.space",
-          "path": "/tinyspace",
-          "url": "https://websites.briancrink.com/tinyspace",
+          "title": "PersonalSpheres.com",
+          "path": "/personalspheres",
+          "url": "https://websites.briancrink.com/personalspheres",
+          "dev": {
+            "status": "planned",
+            "version": "v2.0.0",
+            "category": "Site"
+          },
+          "availability": {
+            "status": "preview"
+          }
+        },
+        {
+          "title": "StackMyDock.com",
+          "path": "/stackmydock",
+          "url": "https://websites.briancrink.com/stackmydock",
           "dev": {
             "status": "planned",
             "version": "v2.0.0",
