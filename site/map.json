@@ -3808,8 +3808,8 @@
           "path": "/humancompiled",
           "url": "https://websites.briancrink.com/humancompiled",
           "dev": {
-            "status": "planned",
-            "version": "v2.0.0",
+            "status": "in-development",
+            "version": "v1.0.0",
             "category": "Site"
           },
           "availability": {
